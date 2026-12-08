@@ -1,0 +1,14 @@
+{
+  "name": "aureon-agency-website",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "24.x"
+  },
+  "scripts": {
+    "dev": "node scripts/build.ts && node scripts/serve.mjs",
+    "build": "node scripts/build.ts",
+    "start": "node scripts/serve.mjs"
+  }
+}
